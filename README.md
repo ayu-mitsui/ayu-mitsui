@@ -1,4 +1,5 @@
-## Hi there 👋
+## 自己紹介
+こんにちは！鮎です。プログラミングを勉強中で、GitHubを使ってコード管理を始めました。
 
 <!--
 **ayu-mitsui/ayu-mitsui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
